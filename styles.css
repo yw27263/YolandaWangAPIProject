@@ -1,0 +1,116 @@
+/* IMPORT CLASSIC SERIF FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+
+/* MAIN CONTAINER — THE GALLERY HALL */
+main.container {
+  background: rgba(255, 255, 255, 0.85);
+  border: 6px double #b8a46a;
+  padding: 3rem;
+  box-shadow:
+    0 0 0 6px #e6d9b8,
+    0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+body {
+  font-size: 1.15rem; /* overall text bigger */
+  background:
+    linear-gradient(135deg, #f4f1ec, #e6dfd3);
+  color: #3b2f2f;
+  font-family: 'Playfair Display', serif;
+}
+
+h1 {
+  font-size: 3.4rem;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.btn {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* BUTTONS — POLISHED BRASS ENERGY */
+.btn {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 0.05em;
+  border-radius: 0;
+  padding: 0.6rem 1.4rem;
+  transition: all 0.2s ease;
+}
+
+/* BUTTON LAYOUT */
+.text-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* GROUP THE TOP BUTTONS */
+#getEuropeanPt,
+#getGR,
+#getFish {
+  width: 320px;
+  margin-bottom: 0.75rem;
+}
+
+.btn-primary {
+  background: linear-gradient(145deg, #8b6b3e, #b8a46a);
+  border: 1px solid #6e552e;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(145deg, #a17c48, #d6c28a);
+  transform: translateY(-1px);
+}
+
+.btn-success {
+  background: linear-gradient(145deg, #4e6b52, #7a9c7d);
+  border: 1px solid #3f5643;
+}
+
+.btn-success:hover {
+  background: linear-gradient(145deg, #5f8365, #9fbca2);
+}
+
+/* ART DISPLAY — FRAMED LIKE A MASTERPIECE */
+#display {
+  margin-top: 1rem;
+  border: 10px solid #3b2f2f;
+  outline: 6px solid #b8a46a;
+  background: #fdfcf9;
+}
+
+/* FAVORITES GALLERY */
+#favorite-list {
+  margin-top: 1.5rem;
+  list-style: none;
+  padding-left: 0;
+}
+
+#favorite-list .list-group-item {
+  font-family: 'Playfair Display', serif;
+  display: flex;
+  justify-content:space-around;
+  background: #faf8f3;
+  border-left: 5px solid #b8a46a;
+  margin-bottom: 0.5rem;
+}
+
+
+
+/* SUBTLE AGING EFFECT */
+main.container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at top left, rgba(0,0,0,0.05), transparent 40%),
+    radial-gradient(circle at bottom right, rgba(0,0,0,0.05), transparent 40%);
+  pointer-events: none;
+}
